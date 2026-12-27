@@ -57,6 +57,8 @@ publishMods {
             slug = "ftb-library-forge"
             slug = "trenzalore"
         }
+        client = true
+        server = true
     }
 
     curseforge("curseforgeNeoForge") {
